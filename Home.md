@@ -2,7 +2,7 @@
 
 ## はじめに
 
-- [ ] はじめに
+- [x] はじめに
 
 ## 言語
 
@@ -39,11 +39,11 @@
             - [ ] Definitions of recursive objects in co-inductive types
         - [ ] Assertions and proofs
 - [ ] Gallina の拡張
-    - [ ] レコード型
-        - [ ] プリミティブ射影
-            - [ ] プリミティブレコード型
-            - [ ] 簡約
-            - [ ] 互換性射影と match
+    - [x] レコード型
+        - [x] プリミティブ射影
+            - [x] プリミティブレコード型
+            - [x] 簡約
+            - [x] 互換性射影と match
     - [ ] Variants and extensions of match
         - [ ] Multiple and nested pattern matching
         - [ ] Pattern-matching on boolean values: the if expression
@@ -58,7 +58,7 @@
             - [ ] Printing of the elimination predicate
             - [ ] Printing matching on irrefutable patterns
             - [ ] Printing matching on booleans
-    - [ ] 高度な再帰関数
+    - [x] 高度な再帰関数
     - [ ] Section mechanism
     - [ ] Module system
         - [ ] Reserved commands inside an interactive module
@@ -88,12 +88,12 @@
         - [ ] Explicit displaying of implicit arguments for pretty-printing
         - [ ] Interaction with subtyping
         - [ ] Deactivation of implicit arguments for parsing
-        - [ ] 正準構造
-        - [ ] 変数の暗黙の型
-        - [ ] 暗黙の一般化
-    - [ ] コアーション
-    - [ ] 全ての構成を表示する
-    - [ ] ユニバースを表示する
+        - [x] 正準構造
+        - [x] 変数の暗黙の型
+        - [x] 暗黙の一般化
+    - [x] コアーション
+    - [x] 全ての構成を表示する
+    - [x] ユニバースを表示する
     - [ ] Existential variables
         - [ ] Explicit displaying of existential instances for pretty-printing
         - [ ] Solving existential variables using tactics
@@ -485,23 +485,23 @@
         - [ ] Coercion at function application
         - [ ] Coercion to a type
         - [ ] Coercion to a function
-- [ ] 正準構造
-    - [ ] 表記法オーバーローディング
-        - [ ] 派生した正準構造
-    - [ ] 構造の階層
-        - [ ] 正準構造のコンパクトな定義
-- [ ] 型クラス
-    - [ ] クラスとインスタンスの宣言
-    - [ ] クラスの束縛
-    - [ ] パラメータ化されたインスタンス
-    - [ ] セクションとコンテキスト
-    - [ ] 階層の構築
-        - [ ] スーパークラス
-        - [ ] 部分構造
-    - [ ] コマンドの概要
-        - [ ] 透明な型クラス、不透明な型クラス
-        - [ ] Options
-        - [ ] 型クラスの eauto :=
+- [x] 正準構造
+    - [x] 表記法オーバーローディング
+        - [x] 派生した正準構造
+    - [x] 構造の階層
+        - [x] 正準構造のコンパクトな定義
+- [x] 型クラス
+    - [x] クラスとインスタンスの宣言
+    - [x] クラスの束縛
+    - [x] パラメータ化されたインスタンス
+    - [x] セクションとコンテキスト
+    - [x] 階層の構築
+        - [x] スーパークラス
+        - [x] 部分構造
+    - [x] コマンドの概要
+        - [x] 透明な型クラス、不透明な型クラス
+        - [x] Options
+        - [x] 型クラスの eauto :=
 - [ ] Omega: a solver for quantifier-free problems in Presburger Arithmetic
     - [ ] Description of omega
     - [ ] Arithmetical goals recognized by omega
