@@ -8,7 +8,7 @@
 
 - [ ] 仕様記述言語 Gallina
     - [ ] About the grammars in the manual
-    - [ ] Lexical conventions
+    - [x] Lexical conventions
     - [ ] Terms
         - [ ] Syntax of terms
         - [ ] Types
