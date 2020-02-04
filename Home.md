@@ -7,8 +7,8 @@
 ## 言語
 
 - [ ] 仕様記述言語 Gallina
-    - [x] About the grammars in the manual
-    - [x] Lexical conventions
+    - [x] マニュアル中の文法について
+    - [x] 字句規則
     - [ ] Terms
         - [ ] Syntax of terms
         - [ ] Types
