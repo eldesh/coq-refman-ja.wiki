@@ -165,7 +165,7 @@
         - [ ] Scope qualifiers for Set and Unset
     - [ ] Requests to the environment
     - [ ] Loading files
-    - [ ] Compiled files
+    - [x] コンパイルされたファイル ([#3](https://github.com/eldesh/coq-refman-ja/pull/3))
     - [ ] Loadpath
     - [ ] Backtracking
     - [ ] Quitting and debugging
